@@ -23,14 +23,14 @@
     "@cohory/events": "workspace:*",
     "@cohory/payments": "workspace:*",
     "drizzle-orm": "0.45.4",
-    "pg-boss": "12.38.0",
+    "pg-boss": "12.40.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@cohory/config": "workspace:*",
-    "@types/node": "22.20.5",
-    "standardwebhooks": "1.1.1",
+    "@types/node": "22.20.7",
+    "standardwebhooks": "1.3.0",
     "typescript": "6.0.3",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
